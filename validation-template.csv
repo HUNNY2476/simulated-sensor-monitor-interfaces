@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,SYN-0001 accepted,SYN-0001 ACCEPTED,pass,output.txt (test.csv section)
+T02,Missing or empty input,Row with empty value rejected,"REJECTED: missing field (SYN-0002)",pass,output.txt (test.csv section)
+T03,Constraint violation,sensor humidity rejected,SYN-0003 REJECTED: unknown sensor,pass,output.txt (test.csv section)

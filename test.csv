@@ -1,0 +1,4 @@
+sample_id,timestamp,sensor,value,threshold,status
+SYN-0001,2026-01-01T08:00:00Z,voltage,42,60,open
+SYN-0002,2026-01-01T09:00:00Z,current,,57,open
+SYN-0003,2026-01-01T10:00:00Z,humidity,30,50,open
